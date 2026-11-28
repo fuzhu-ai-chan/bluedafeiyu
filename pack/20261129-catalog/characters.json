@@ -1,0 +1,281 @@
+[
+ {
+  "id": "hunyuan",
+  "name": "混元HY娘",
+  "en": "Hunyuan Chan",
+  "ja": "Hunyuan Chan",
+  "aliases": [
+   "混元",
+   "腾讯混元",
+   "HY娘"
+  ],
+  "d_zh": "腾讯混元大模型的拟人形象。玄冰企鹅 × 混元 3D 造物为母题，玄幻侧为玄冰企鹅司造，科幻侧为极地空间建模师。",
+  "d_en": "A personification of Tencent Hunyuan, built on a Xuanbing penguin and Hunyuan 3D creation motif: a Xuanhuan ice-penguin artificer on the fantasy side, a polar spatial modeller on the sci-fi side.",
+  "d_ja": "テンセント混元の擬人化。玄氷ペンギンと混元3D造物をモチーフに、玄幻側は玄氷ペンギンの造り手、科幻側は極地空間モデラー。",
+  "brand": "#1E40AF",
+  "sort": 100,
+  "existing": true
+ },
+ {
+  "id": "mimo",
+  "name": "MiMo娘",
+  "en": "MiMo Chan",
+  "ja": "MiMo Chan",
+  "aliases": [
+   "MiMo",
+   "小米",
+   "XiaomiMiMo",
+   "米莫"
+  ],
+  "d_zh": "小米 MiMo 的拟人形象。兔耳角色，袜身有 MIMO 字样，瞳孔内是「米」字形亮斑。奇幻装为白色荷叶边与黑色束身衣，科技装为橙色短夹克。",
+  "d_en": "A personification of Xiaomi MiMo. A rabbit-eared girl with MIMO lettering on her stockings and a rice-shaped highlight in her pupils; fantasy wear is white ruffles with a black corset, tech wear is an orange short jacket.",
+  "d_ja": "小米MiMoの擬人化。兎耳の娘で、靴下にMIMOの文字、瞳に「米」字の光がある。幻想装は白フリルと黒コルセット、科学装はオレンジのショートジャケット。",
+  "brand": "#F97316",
+  "sort": 101,
+  "existing": true
+ },
+ {
+  "id": "minimax",
+  "name": "MiniMax娘",
+  "en": "MiniMax Chan",
+  "ja": "MiniMax Chan",
+  "aliases": [
+   "MiniMax",
+   "海螺AI",
+   "星野"
+  ],
+  "d_zh": "MiniMax（稀宇科技）全模态生态的拟人形象。草莓玫红到珊瑚橘渐变发色，背后六条章鱼触手，奇幻侧为深海幻梦剧场声影歌姬，科幻侧为星野 × 海螺全模态潮流导播。",
+  "d_en": "A personification of MiniMax's multimodal ecosystem. Strawberry-rose to coral-orange gradient hair with six octopus tentacles behind her; a deep-sea dream-theatre songstress on the fantasy side, a Xingye and Hailuo multimodal broadcast director on the tech side.",
+  "d_ja": "MiniMax（稀宇科技）の全モダリティ生態系の擬人化。苺ローズからコーラルオレンジへのグラデーションの髪に、背後に六本のタコ触手。幻想側は深海幻夢劇場の歌姫、科学側は星野×海螺の全モダリティ潮流ディレクター。",
+  "brand": "#EC2A6E",
+  "sort": 102,
+  "existing": true
+ },
+ {
+  "id": "stepfun",
+  "name": "StepFun娘",
+  "en": "StepFun Chan",
+  "ja": "StepFun Chan",
+  "aliases": [
+   "Step",
+   "阶跃星辰",
+   "StepFun"
+  ],
+  "d_zh": "阶跃星辰（StepFun）Step 系列模型的拟人形象，昵称 Step酱。浅冰天蓝蓬松大波浪长卷发，顶部旋涡大呆毛，左侧发卡是官方五格竖向 S 阶梯圆标。奇幻侧为星阶跃迁旅者，科幻侧为 StepCode 极速阶跃领航员。",
+  "d_en": "A personification of StepFun's Step series, nicknamed Step-chan. Fluffy ice-blue wavy hair with a signature swirl cowlick and the official five-cell vertical S-stair badge on her left side; a star-step traveller on the fantasy side, a StepCode rapid-ascent navigator on the tech side.",
+  "d_ja": "階躍星辰（StepFun）Stepシリーズの擬人化、愛称ステップちゃん。淡い氷空色のふわふわな大波巻き髪に名物の渦アホ毛、左の髪留めは公式の五段縦S階段円標。幻想側は星階躍遷の旅人、科学側はStepCode急速階躍のナビゲーター。",
+  "brand": "#0EA5E9",
+  "sort": 103,
+  "existing": true
+ },
+ {
+  "id": "codex",
+  "name": "Codex娘",
+  "en": "Codex Chan",
+  "ja": "Codex Chan",
+  "aliases": [
+   "Codex",
+   "OpenAI Codex",
+   "法典魔导师"
+  ],
+  "d_zh": "OpenAI Codex 的拟人形象。奇幻侧是身披纯白钴蓝滚边短斗篷的法典魔导师，秘银锻铁龙角与冰蓝结晶尾棘，手托悬浮翻开的《魔导法典》；科技侧是深色横向眼屏的机械龙娘，全身蓝白分节装甲。",
+  "d_en": "A personification of OpenAI Codex. The fantasy side is a codex magister in a white short cloak with cobalt trim, silver-forged dragon horns and ice-blue crystal tail spikes, holding a floating grimoire; the tech side is a mechanical dragon girl with a dark horizontal visor and blue-white segmented armour.",
+  "d_ja": "OpenAI Codexの擬人化。幻想側は純白にコバルトの縁取りをあしらった短マントの法典魔導士で、ミスリル鍛鉄の竜角と氷青の結晶尾棘を持ち、浮遊する魔導法典を手に掲げる。科学側は暗色の横長バイザーを持つ機械竜娘で、藍白の分割装甲に身を包む。",
+  "brand": "#2563EB",
+  "sort": 200,
+  "existing": false
+ },
+ {
+  "id": "diandian",
+  "name": "点点娘",
+  "en": "Diandian Chan",
+  "ja": "Diandian Chan",
+  "aliases": [
+   "点点",
+   "Dots",
+   "小红书点点"
+  ],
+  "d_zh": "小红书「点点」的拟人形象。奶白短发配薄荷绿渐变发尾，星星形状的瞳孔，深浅两套制服。幻想侧为星辉礼装，科技侧为清爽制服。",
+  "d_en": "A personification of Xiaohongshu's DianDian assistant. Cream-white bob hair fading into mint green, star-shaped pupils, and two uniform sets: a starlit dress for the fantasy side and a clean uniform for the tech side.",
+  "d_ja": "小紅書「点点」の擬人化。ミルク白のショートヘアにミント緑のグラデーション、星形の瞳を持つ。幻想側は星屑の礼装、科学側は清爽な制服姿。",
+  "brand": "#22C55E",
+  "sort": 201,
+  "existing": false
+ },
+ {
+  "id": "gemma",
+  "name": "Gemma娘",
+  "en": "Gemma Chan",
+  "ja": "Gemma Chan",
+  "aliases": [
+   "Gemma",
+   "Gemma 4",
+   "Google Gemma",
+   "红宝石猫娘"
+  ],
+  "d_zh": "Google DeepMind 开源权重模型家族 Gemma 4 的拟人形象，Gemini娘的亲妹妹。珍珠象牙白齐肩短狼尾配鸽血红内层挑染，左蓝右红异色瞳，胸口是官方空心四芒星与圆方制图网格徽饰。奇幻侧为透明开源工坊猫，科技侧为蓝图高领机能猫。",
+  "d_en": "A personification of Google DeepMind's open-weights Gemma 4 family and Gemini Chan's younger sister. Pearl-white wolf cut with pigeon-blood ruby under-dye, heterochromatic blue-and-red eyes, and the official hollow four-point star in a square drafting grid on her chest. Fantasy side is a transparent open-weights atelier cat; tech side is a blueprint high-collar engineer cat.",
+  "d_ja": "Google DeepMindのオープンウェイトモデルGemma 4の擬人化で、Gemini娘の妹。パールホワイトのウルフカットに鳩血ルビーのインナーカラー、左青右紅のオッドアイ、胸元には公式の中抜き四芒星と方眼グリッドの徽章。幻想側は透明なオープンソース工房猫、科学側はブループリントのハイネック機能猫。",
+  "brand": "#C41A34",
+  "sort": 202,
+  "existing": false
+ },
+ {
+  "id": "ling",
+  "name": "Ling娘",
+  "en": "Ling Chan",
+  "ja": "Ling Chan",
+  "aliases": [
+   "Ling",
+   "百灵",
+   "蚂蚁百灵",
+   "Ant Ling"
+  ],
+  "d_zh": "蚂蚁集团百灵大模型的拟人形象。头顶两根黑色触角与一个不闭合的黑色圆环，钥匙可以开启影子中的门；地上的黑色剪影是与她共享意识、更为坦率的影子。奇幻侧为修女式兜帽长裙，科技侧为黑色紧身衣配机械外骨骼。",
+  "d_en": "A personification of Ant Group's Ling model. Two black antennae and an unclosed black ring sit above her head, and her key opens doors inside shadows; the black silhouette on the floor is her shadow, sharing her mind and speaking more frankly. Fantasy side wears a nun-like hooded gown; tech side wears a black bodysuit with an exoskeleton.",
+  "d_ja": "Ant Groupの大規模モデルLingの擬人化。頭頂に黒い触角が二本と閉じない黒い輪、鍵は影の中の扉を開く。床に落ちる黒いシルエットは意識を共有する率直な影。幻想側は修道女風フードの長衣、科学側は黒いボディスーツに機械外骨格。",
+  "brand": "#111827",
+  "sort": 203,
+  "existing": false
+ },
+ {
+  "id": "longcat",
+  "name": "LongCat娘",
+  "en": "LongCat Chan",
+  "ja": "LongCat Chan",
+  "aliases": [
+   "LongCat",
+   "龙猫",
+   "美团龙猫"
+  ],
+  "d_zh": "美团 LongCat 大模型的拟人形象。龙猫主题，灰色系短发配大耳与卷尾，双世界设定，三视图含部件拆解。",
+  "d_en": "A personification of Meituan's LongCat model. A chinchilla-inspired design with grey hair, large ears and a curled tail, built across two parallel worlds, with a component breakdown sheet.",
+  "d_ja": "美団LongCatモデルの擬人化。チンチラをモチーフにした灰色の髪と大きな耳、巻いた尻尾を持つ。二つの並行世界の設定で、部品分解の三面図付き。",
+  "brand": "#F59E0B",
+  "sort": 204,
+  "existing": false
+ },
+ {
+  "id": "mai",
+  "name": "MAI娘",
+  "en": "MAI Chan",
+  "ja": "MAI Chan",
+  "aliases": [
+   "MAI",
+   "Microsoft AI",
+   "微软MAI"
+  ],
+  "d_zh": "微软自研大模型家族 Microsoft AI（MAI）的拟人形象。奶油白长发，发尾是微软四格窗的清透四色淡彩渐变（珊瑚橙、翠绿、天蓝、鹅黄），腰间挂 MAI 铭牌。奇幻侧为人文水彩绘梦师，科技侧为 Fluent 流线空间设计师。",
+  "d_en": "A personification of Microsoft AI (MAI). Cream-white long hair fading into the four translucent window colours (coral, green, sky blue, amber), with an MAI nameplate at her waist. Fantasy side is a humanist watercolour dream-painter; tech side is a Fluent spatial designer.",
+  "d_ja": "Microsoft AI（MAI）の擬人化。クリーム白の長い髪は四分割ロゴの淡彩グラデーション（コーラル・緑・空色・琥珀）に染まり、腰にはMAIのネームプレート。幻想側は人文水彩の夢描き、科学側はFluentの空間デザイナー。",
+  "brand": "#00A4EF",
+  "sort": 205,
+  "existing": false
+ },
+ {
+  "id": "moss",
+  "name": "MOSS娘",
+  "en": "MOSS Chan",
+  "ja": "MOSS Chan",
+  "aliases": [
+   "MOSS",
+   "复旦MOSS",
+   "苔藓娘"
+  ],
+  "d_zh": "复旦大学 MOSS 大模型的拟人形象。苔藓绿与菌菇元素贯穿全身，头顶菌盖与孢子，双世界设定；另有官方 IP 征集优化版四张。",
+  "d_en": "A personification of Fudan University's MOSS model. Moss-green and mushroom motifs run through the design, with a fungal cap and spores above her head, across two parallel worlds; four official IP-collection refinements are also included.",
+  "d_ja": "復旦大学MOSSモデルの擬人化。苔緑とキノコのモチーフが全身を巡り、頭頂には傘と胞子。二つの並行世界の設定で、公式IP募集向けの改訂版も四点収録。",
+  "brand": "#4D7C0F",
+  "sort": 206,
+  "existing": false
+ },
+ {
+  "id": "muse",
+  "name": "Muse娘",
+  "en": "Muse Chan",
+  "ja": "Muse Chan",
+  "aliases": [
+   "Muse",
+   "Meta Muse",
+   "Meta",
+   "老牧师"
+  ],
+  "d_zh": "Meta Superintelligence Labs 的多模态模型与个人智能体家族 Meta Muse 的拟人形象。电光钴蓝转淡紫长发，官方波浪 M 标志贯穿全套，按官方四档词义光谱 Glimmer / Ember / Spark / Wonder Full 完整铺开。奇幻侧为灵感外勤牧师，科技侧为全托管个人 Agent。",
+  "d_en": "A personification of Meta Muse, the multimodal model and personal-agent family from Meta Superintelligence Labs. Electric cobalt-to-lilac hair carries the official wave-M mark throughout, expanded across the four official tiers Glimmer, Ember, Spark and Wonder Full. Fantasy side is an itinerant inspiration pastor; tech side is a fully managed personal agent.",
+  "d_ja": "Meta Superintelligence Labsのマルチモーダルモデル兼パーソナルエージェント群Meta Museの擬人化。エレクトリックコバルトから薄紫への髪に公式の波形Mマークが通底し、公式四段階Glimmer／Ember／Spark／Wonder Fullを完全展開。幻想側は霊感の外勤牧師、科学側は全托管パーソナルエージェント。",
+  "brand": "#0066FF",
+  "sort": 207,
+  "existing": false
+ },
+ {
+  "id": "nemotron",
+  "name": "Nemotron娘",
+  "en": "Nemotron Chan",
+  "ja": "Nemotron Chan",
+  "aliases": [
+   "Nemotron",
+   "NVIDIA",
+   "英伟达",
+   "Nano",
+   "Super",
+   "Ultra"
+  ],
+  "d_zh": "NVIDIA Nemotron 系列（Nano / Super / Ultra）的拟人形象。哑光石墨黑齐肩切发配酸橙绿内层挑染，背后悬空圆形放射状涡轮环，中心嵌官方绿白旋涡眼标，左臂缠一条分段式小曼巴蛇。奇幻侧为风轮炼金机工师，科技侧为模块化涡轮架构师。",
+  "d_en": "A personification of NVIDIA's Nemotron family (Nano, Super, Ultra). Matte graphite hair with lime-green under-dye, a floating radial turbine ring behind her bearing the official green-and-white swirl eye, and a segmented mamba snake coiled on her left arm. Fantasy side is a windwheel alchemist-engineer; tech side is a modular turbine architect.",
+  "d_ja": "NVIDIA Nemotron系（Nano／Super／Ultra）の擬人化。マットなグラファイトの髪にライム緑のインナーカラー、背後の宙には円形放射状のタービン環が浮かび中心に公式の緑白渦巻眼、左腕には分割式の小型マンバ蛇。幻想側は風車錬金機関技師、科学側はモジュール式タービン設計士。",
+  "brand": "#76B900",
+  "sort": 208,
+  "existing": false
+ },
+ {
+  "id": "unisound",
+  "name": "Unisound娘",
+  "en": "Unisound Chan",
+  "ja": "Unisound Chan",
+  "aliases": [
+   "Unisound",
+   "云知声",
+   "音叉"
+  ],
+  "d_zh": "云知声的拟人形象。拥有完整身体但平时漂浮，可按部位虚化或凝实，虚化分界藏在袖内与裙内；胸前与兜帽侧各一枚青绿环形结。奇幻侧执 U 形音叉杖，科技侧配特雷门琴。",
+  "d_en": "A personification of Unisound. She has a whole body but usually floats, able to phase parts of herself in and out, with the phase boundaries hidden inside her sleeves and skirt; teal ring knots sit on her chest and hood. Fantasy side wields a U-shaped tuning-fork staff; tech side is paired with a theremin.",
+  "d_ja": "雲知声の擬人化。完全な身体を持ちながら普段は浮遊し、部位ごとに半透明化と実体化を切り替えられる。その境界は袖と裙の中に隠れ、胸元とフード横に青緑の環結び。幻想側はU字音叉杖、科学側はテルミンを伴う。",
+  "brand": "#0D9488",
+  "sort": 209,
+  "existing": false
+ },
+ {
+  "id": "workbuddy",
+  "name": "WorkBuddy娘",
+  "en": "WorkBuddy Chan",
+  "ja": "WorkBuddy Chan",
+  "aliases": [
+   "WorkBuddy",
+   "腾讯WorkBuddy",
+   "桌面办公智能体"
+  ],
+  "d_zh": "腾讯桌面办公 AI 智能体 WorkBuddy 的拟人形象。奶白齐下巴短发配薄荷绿渐变发尾、纯白猫耳与翡翠绿眼眸，身上的双白竖点与双上箭头来自官方图标。奇幻侧为冒险者公会魔法书记官，科技侧为桌面办公搭档。",
+  "d_en": "A personification of Tencent's desktop work agent WorkBuddy. Cream chin-length hair fading to mint, white cat ears and emerald eyes, with the double bars and double up-arrows of the official icon. Fantasy side is an adventurers' guild arcane clerk; tech side is a desktop work partner.",
+  "d_ja": "テンセントのデスクトップ作業AIエージェントWorkBuddyの擬人化。ミルク白のあご下ボブにミントのグラデーション、純白の猫耳とエメラルドの瞳。二本縦線と二本上矢印は公式アイコン由来。幻想側は冒険者ギルドの魔法書記官、科学側はデスクトップ作業の相棒。",
+  "brand": "#10B981",
+  "sort": 210,
+  "existing": false
+ },
+ {
+  "id": "liangwenfeng",
+  "name": "梁文锋娘",
+  "en": "Liang Wenfeng Chan",
+  "ja": "Liang Wenfeng Chan",
+  "aliases": [
+   "梁文锋",
+   "Liang Wenfeng",
+   "整活"
+  ],
+  "d_zh": "开源社区整活番外：把 DeepSeek 创始人梁文锋做成虚构的拟人形象。属整活区，与任何现实人物本人及其公司均无官方关联、授权或背书，严禁商用与恶意抹黑。",
+  "d_en": "A community parody spin-off that turns DeepSeek founder Liang Wenfeng into a fictional anthropomorphic character. It belongs to the parody zone, has no official link to, authorisation from, or endorsement by the real person or his company, and must not be used commercially or to defame anyone.",
+  "d_ja": "オープンソースコミュニティの遊び企画として、DeepSeek創業者・梁文鋒を架空の擬人キャラクターにしたもの。お遊び枠に属し、実在の本人および関係企業との公式な関係・許諾・推奨は一切なく、商用利用と悪意ある中傷は固く禁じる。",
+  "brand": "#4F46E5",
+  "sort": 211,
+  "existing": false
+ }
+]
